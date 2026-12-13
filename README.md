@@ -35,7 +35,7 @@
 | [002-sudo](challenges/002-sudo/) | 前任者の置き土産 | misc | ★☆☆☆☆ | SSH |
 | [003-http](challenges/003-http/) | ブラウザには見えない | web | ★☆☆☆☆ | HTTP |
 | [004-log](challenges/004-log/) | 退職したはずでは？ | forensics | ★★★☆☆ | SSH |
-| [005-url](challenges/005-url/) | 同じ道のはずなのに | web | ★★★★★ | HTTP |
+| [005-url](challenges/005-url/) | 同じ道のはずなのに | web | ★★★★☆ | HTTP |
 
 各問題の遊び方は、それぞれのフォルダの `README.md` に書いてあります。
 
@@ -72,7 +72,7 @@ docker compose up -d
 ## ヒントと解説
 
 - 各問題の `challenge.yml` に、最初のヒント（3つまで）が入っています。
-- くわしいヒントと解き方（writeup）は、別リポジトリ **security-with-nonchan-writeups** にあります。自分で挑戦してから見るのがおすすめです。
+- くわしいヒントと解き方（writeup）は、別リポジトリ **security-with-nonchan-writeups** にあります(今現在非公開)。自分で挑戦してから見るのがおすすめです。
 
 ## ディレクトリ構成
 
