@@ -1,0 +1,20 @@
+id: "004-log"
+name: "退職したはずでは？"
+category: forensics
+difficulty: medium
+author: "noriko"
+flag_format: "NONCHAN{...}"
+description: |
+  前任者は 2026-12-08 に退職し、それから数日が経ちました。
+
+  セキュリティ担当者から、昨夜、不審なSSHアクセスがあったとの連絡がありました。
+
+  どうやら前任者のアカウントが削除されていなかったようです。
+
+  ログを調査し、不審なアクセスによって作成されたファイルを特定してください。
+hints:                  # 問題側はヒント3まで。全ヒントは writeups の writeup.md にある
+  - "ログは /var/log にあります。player が読めるファイルを探してみましょう。"
+  - "SSH のログは auth.log です。失敗の記録が大量にありますが、探したいのは「成功」です。grep で絞り込めます。"
+  - "前任者のユーザー名は、/home を見ると分かります。"
+files: []
+image: "noriko3/nonchan-004-log:latest"

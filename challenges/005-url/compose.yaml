@@ -1,0 +1,13 @@
+name: nonchan005
+
+services:
+  web:
+    image: noriko3/nonchan-005-web:latest
+    ports:
+      - "127.0.0.1:10418:80"
+    depends_on:
+      - app
+
+  app:
+    image: noriko3/nonchan-005-app:latest
+    read_only: true

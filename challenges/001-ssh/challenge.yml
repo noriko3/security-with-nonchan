@@ -1,0 +1,14 @@
+id: "001-ssh"
+name: "SSH で入ってみよう"
+category: misc
+difficulty: beginner
+author: "noriko"
+flag_format: "NONCHAN{...}"
+description: |
+  Docker イメージを pull して起動し、SSH でログインしてみよう。
+  ログインしたら FLAG を見つけよう。
+hints:                  # 問題側はヒント3まで。全ヒントは writeups の writeup.md にある
+  - "docker run のとき -p でポートを公開しよう"
+  - "ユーザー名は player、パスワードは nonchan"
+files: []
+image: "noriko3/nonchan-001-ssh:latest"

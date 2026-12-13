@@ -1,0 +1,23 @@
+id: "005-url"
+name: "同じ道のはずなのに"
+category: web
+difficulty: hard        # ★★★★★ チャレンジ問題
+author: "noriko"
+flag_format: "NONCHAN{...}"
+description: |
+  前任者が構築したWebシステムがあります。
+
+  管理画面には認証が設定されているので、セキュリティ上の問題はないとのことです。
+
+  しかし、本当にそうでしょうか？
+
+  URLの解釈に関する問題を解き、フラグを取得してください。
+hints:                  # 問題側はヒント3まで。全ヒントは writeups の writeup.md にある
+  - "第3問で使用したcurlを覚えていますか？ HTTPステータスコードやレスポンスヘッダーを確認してみましょう。"
+  - "管理画面 /admin には認証がかかっています。でも、サーバーに届くURLの「書き方」は一通りでしょうか？"
+  - "URLでは、同じ文字を異なる形式で表現できる場合があります。"
+files:
+  - compose.yaml
+images:
+  - "noriko3/nonchan-005-web:latest"
+  - "noriko3/nonchan-005-app:latest"

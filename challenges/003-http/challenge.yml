@@ -1,0 +1,20 @@
+id: "003-http"
+name: "ブラウザには見えない"
+category: web
+difficulty: beginner
+author: "noriko"
+flag_format: "NONCHAN{...}"
+description: |
+  前任者が社内用のWebサーバーを構築していました。
+
+  引き継ぎ資料には一言だけ書かれています。
+
+  「ブラウザで見えているものがすべてではありません」
+
+  フラグを探してください。
+hints:                  # 問題側はヒント3まで。全ヒントは writeups の writeup.md にある
+  - "サーバーは、画面に表示される本文以外にも情報を返しています。"
+  - "curl の -i オプションを使うと、レスポンスヘッダーも表示できます。"
+  - "ステータスコード 403 は「アクセス禁止」です。そのときのレスポンスヘッダーに何か書かれていませんか？"
+files: []
+image: "noriko3/nonchan-003-http:latest"

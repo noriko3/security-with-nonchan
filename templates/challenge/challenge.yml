@@ -1,0 +1,12 @@
+id: "000-name"          # ディレクトリ名と一致させる
+name: ""                # 表示名
+category: web           # web / crypto / pwn / rev / forensics / misc など
+difficulty: easy        # easy / medium / hard
+author: ""
+flag_format: "NONCHAN{...}"
+description: |
+  問題文（参加者に見せる文章）
+hints: []              # ヒント3まで。全ヒントは writeups の writeup.md に書く
+files: []               # dist/ 内の配布ファイル名
+server: false           # true なら server/ に Dockerfile を置く
+# flag はここに書かない（writeups リポジトリの flag.txt を参照）

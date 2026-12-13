@@ -1,0 +1,18 @@
+id: "002-sudo"
+name: "前任者の置き土産"
+category: misc
+difficulty: beginner
+author: "noriko"
+flag_format: "NONCHAN{...}"
+description: |
+  前任者が退職しました。
+
+  引き継ぎ用のメモを自分のホームディレクトリに残しているそうです。
+
+  メモを探し、フラグを取得してください。
+hints:                  # 問題側はヒント3まで。全ヒントは writeups の writeup.md にある
+  - "このサーバーには、どんなユーザーがいるでしょうか？"
+  - "自分の権限では読めなくても、他のユーザーの権限なら読めるかもしれません。"
+  - "`sudo -l` を実行してみましょう。"
+files: []
+image: "noriko3/nonchan-002-sudo:latest"
