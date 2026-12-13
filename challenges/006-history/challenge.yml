@@ -1,0 +1,20 @@
+id: "006-history"
+name: "履歴は語る"
+category: misc
+difficulty: beginner    # ★★☆☆☆
+author: "noriko"
+flag_format: "NONCHAN{...}"
+description: |
+  前任者（zennninsha）は、作業が終わるたびにターミナルの画面をきれいにしていたそうです。
+
+  「最後に clear してるから大丈夫！」
+
+  本当にそうでしょうか？
+
+  フラグを取得してください。
+hints:                  # 問題側はヒント3まで。全ヒントは writeups の writeup.md にある
+  - "前任者の作業を調べたいね。第2問で使ったコマンド、覚えてる？"
+  - "`sudo -l` で自分に許可された操作を確認しよう。"
+  - "`sudo -iu zennninsha` で前任者のログインシェルを開こう。"
+files: []
+image: "noriko3/nonchan-006-history:latest"
