@@ -1,7 +1,7 @@
 id: "005-url"
 name: "同じ道のはずなのに"
 category: web
-difficulty: hard        # ★★★★★ チャレンジ問題
+difficulty: hard        # ★★★★☆ チャレンジ問題
 author: "noriko"
 flag_format: "NONCHAN{...}"
 description: |
