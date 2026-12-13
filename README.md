@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/logo.png" alt="のんちゃんと学ぶ セキュリティ / Security with Nonchan" width="640">
+<img src="images/web/logo.png" alt="のんちゃんと学ぶ セキュリティ / Security with Nonchan" width="640">
 
 **手を動かしながらセキュリティを学ぶ、ハンズオン形式の CTF 問題集**
 
@@ -40,7 +40,7 @@
 各問題の遊び方は、それぞれのフォルダの `README.md` に書いてあります。
 
 <div align="right">
-<img src="images/nonchan-explain.png" alt="のんちゃん" width="150">
+<img src="images/web/nonchan-explain.png" alt="のんちゃん" width="150">
 </div>
 
 ## 遊び方
@@ -87,7 +87,8 @@ security-with-nonchan/
 ├── docs/                  # 問題の作り方など
 ├── templates/             # 新しい問題の雛形
 ├── tools/                 # new-challenge.sh など
-└── images/                # ロゴ・イラスト
+└── images/                # ロゴ・イラスト（原本）
+    └── web/               # README などで表示する軽量版（縮小・減色）
 ```
 
 フラグの正解や、サーバーのソース・Dockerfile は、この問題リポジトリには含めていません（解説リポジトリにあります）。
