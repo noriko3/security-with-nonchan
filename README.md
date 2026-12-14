@@ -51,6 +51,7 @@
 | [004-log](challenges/004-log/) | 退職したはずでは？ | forensics | ★★★☆☆ | SSH |
 | [005-url](challenges/005-url/) | 同じ道のはずなのに | web | ★★★★☆ | HTTP |
 | [006-history](challenges/006-history/) | 履歴は語る | misc | ★★☆☆☆ | SSH |
+| [007-resident](challenges/007-resident/) | 見覚えのない住人 | misc | ★★☆☆☆ | SSH |
 
 各問題の遊び方は、それぞれのフォルダの `README.md` に書いてあります。
 
@@ -62,7 +63,7 @@
 
 問題には2つのタイプがあります。
 
-### 1. Docker イメージを pull するタイプ（001〜004, 006）
+### 1. Docker イメージを pull するタイプ（001〜004, 006, 007）
 
 ```sh
 # 例: 001-ssh

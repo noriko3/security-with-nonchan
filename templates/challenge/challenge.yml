@@ -1,7 +1,7 @@
 id: "000-name"          # ディレクトリ名と一致させる
 name: ""                # 表示名
 category: web           # web / crypto / pwn / rev / forensics / misc など
-difficulty: easy        # easy / medium / hard
+difficulty: beginner    # beginner / medium / hard（答え合わせサイトの表示名に対応）
 author: ""
 flag_format: "NONCHAN{...}"
 description: |

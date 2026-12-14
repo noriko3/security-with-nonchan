@@ -1,0 +1,18 @@
+id: "007-resident"
+name: "見覚えのない住人"
+category: misc
+difficulty: beginner    # ★★☆☆☆
+author: "noriko"
+flag_format: "NONCHAN{...}"
+description: |
+  前任者から引き継いだサーバーで、引き継ぎ資料に載っていないサービスが動いているようです。
+
+  「このサーバーの中からしか使えないし、APIキーも必要やから大丈夫！」とのこと。
+
+  SSHでログインして、見覚えのないサービスからフラグを取得してください。
+hints:                  # 問題側はヒント3まで。全ヒントは writeups の writeup.md にある
+  - "SSHの接続先はコンテナの22番やね。ほかにも接続を待ってるポート、ないかな？"
+  - "`ss -tlnp` の Local Address:Port 欄を見てみよう。127.0.0.1 は、今ログインしている環境自身を指してるで。"
+  - "SSH先で `curl -i http://127.0.0.1:ポート番号/` を実行して、サーバーからの返事を読んでみよう。"
+files: []
+image: "noriko3/nonchan-007-resident:latest"
